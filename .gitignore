@@ -1,0 +1,8 @@
+.env
+*.log
+*.sql
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+vendor/
